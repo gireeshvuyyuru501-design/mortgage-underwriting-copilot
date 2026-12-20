@@ -1,0 +1,7 @@
+services:
+  backend:
+    build: .
+    ports:
+      - "8116:8116"
+    environment:
+      - OLLAMA_URL=http://host.docker.internal:11434
